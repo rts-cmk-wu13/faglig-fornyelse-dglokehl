@@ -4,8 +4,7 @@ Quick scaffold for a demo webshop using Next.js (app router), Tailwind, zod and 
 
 Install:
 
-```bash
-cd /Users/mothgarden/web/faglig-fornyelse-dglokehl
+```
 npm install
 npm run dev
 ```
