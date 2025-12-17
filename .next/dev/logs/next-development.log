@@ -1,0 +1,190 @@
+[00:00:00.554] Server  LOG      ✓ Ready in 358ms
+[00:00:02.415] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:13.195] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:14.967] Server  WARN    Error: Route "/product/[id]" used `params.id`. `params` is a Promise and must be unwrapped with `await` or `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+[00:01:37.514] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:01:43.341] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:51.383] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:52.145] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:54.648] Server  LOG      ✓ Compiled in 17ms
+[00:04:01.731] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:04:06.069] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:05:36.672] Server  WARN    Error: Route "/product/[id]" used `params.id`. `params` is a Promise and must be unwrapped with `await` or `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+[00:06:03.054] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:06:06.670] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:06:07.476] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:06:08.103] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:06:08.419] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:06:08.711] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:06:09.065] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:06:20.747] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:06:21.612] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:06:26.469] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:06:39.645] Server  WARN    Error: Route "/product/[id]" used `params.id`. `params` is a Promise and must be unwrapped with `await` or `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+[00:06:57.342] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:06:58.904] Server  WARN    Error: Route "/product/[id]" used `params.id`. `params` is a Promise and must be unwrapped with `await` or `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+[00:07:00.589] Server  WARN    Error: Route "/product/[id]" used `params.id`. `params` is a Promise and must be unwrapped with `await` or `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+[00:07:02.252] Server  WARN    Error: Route "/product/[id]" used `params.id`. `params` is a Promise and must be unwrapped with `await` or `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+[00:07:04.033] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:07:05.907] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:07:06.330] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:07:07.347] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:07:08.193] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:07:18.710] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:07:19.280] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:07:27.854] Server  LOG      ✓ Compiled in 26ms
+[00:07:36.403] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:08:17.347] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:09:22.071] Server  LOG      ✓ Compiled in 15ms
+[00:09:22.182] Browser ERROR   ./components/ProductDetailsClient.tsx:12:3
+Parsing ecmascript source code failed
+  10 |   "use client"
+  11 |
+> 12 |   import { useState } from 'react'
+     |   ^^^^^^
+  13 |   import { useCart } from '../context/CartContext'
+  14 |   import { z } from 'zod'
+  15 |
+
+'import', and 'export' cannot be used outside of module code
+
+Import traces:
+  Client Component Browser:
+    ./components/ProductDetailsClient.tsx [Client Component Browser]
+    ./app/product/[id]/page.tsx [Client Component Browser]
+    ./app/product/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/ProductDetailsClient.tsx [Client Component SSR]
+    ./app/product/[id]/page.tsx [Client Component SSR]
+    ./app/product/[id]/page.tsx [Server Component]
+[00:09:40.158] Browser ERROR   ./components/ProductDetailsClient.tsx:12:3
+Parsing ecmascript source code failed
+  10 |   "use client"
+  11 |
+> 12 |   import { useState } from 'react'
+     |   ^^^^^^
+  13 |   import { useCart } from '../context/CartContext'
+  14 |   import { z } from 'zod'
+  15 |
+
+'import', and 'export' cannot be used outside of module code
+
+Import traces:
+  Client Component Browser:
+    ./components/ProductDetailsClient.tsx [Client Component Browser]
+    ./app/product/[id]/page.tsx [Client Component Browser]
+    ./app/product/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/ProductDetailsClient.tsx [Client Component SSR]
+    ./app/product/[id]/page.tsx [Client Component SSR]
+    ./app/product/[id]/page.tsx [Server Component]
+[00:10:12.209] Browser ERROR   uncaughtError: Error: ./components/ProductDetailsClient.tsx:12:3
+Parsing ecmascript source code failed
+  10 |   "use client"
+  11 |
+> 12 |   import { useState } from 'react'
+     |   ^^^^^^
+  13 |   import { useCart } from '../context/CartContext'
+  14 |   import { z } from 'zod'
+  15 |
+
+'import', and 'export' cannot be used outside of module code
+
+Import traces:
+  Client Component Browser:
+    ./components/ProductDetailsClient.tsx [Client Component Browser]
+    ./app/product/[id]/page.tsx [Client Component Browser]
+    ./app/product/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/ProductDetailsClient.tsx [Client Component SSR]
+    ./app/product/[id]/page.tsx [Client Component SSR]
+    ./app/product/[id]/page.tsx [Server Component]
+
+
+[00:10:12.358] Browser ERROR   ./components/ProductDetailsClient.tsx:12:3
+Parsing ecmascript source code failed
+  10 |   "use client"
+  11 |
+> 12 |   import { useState } from 'react'
+     |   ^^^^^^
+  13 |   import { useCart } from '../context/CartContext'
+  14 |   import { z } from 'zod'
+  15 |
+
+'import', and 'export' cannot be used outside of module code
+
+Import traces:
+  Client Component Browser:
+    ./components/ProductDetailsClient.tsx [Client Component Browser]
+    ./app/product/[id]/page.tsx [Client Component Browser]
+    ./app/product/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/ProductDetailsClient.tsx [Client Component SSR]
+    ./app/product/[id]/page.tsx [Client Component SSR]
+    ./app/product/[id]/page.tsx [Server Component]
+[00:10:12.358] Browser ERROR   ./components/ProductDetailsClient.tsx:12:3
+Parsing ecmascript source code failed
+  10 |   "use client"
+  11 |
+> 12 |   import { useState } from 'react'
+     |   ^^^^^^
+  13 |   import { useCart } from '../context/CartContext'
+  14 |   import { z } from 'zod'
+  15 |
+
+'import', and 'export' cannot be used outside of module code
+
+Import traces:
+  Client Component Browser:
+    ./components/ProductDetailsClient.tsx [Client Component Browser]
+    ./app/product/[id]/page.tsx [Client Component Browser]
+    ./app/product/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/ProductDetailsClient.tsx [Client Component SSR]
+    ./app/product/[id]/page.tsx [Client Component SSR]
+    ./app/product/[id]/page.tsx [Server Component]
+[00:10:21.669] Browser ERROR   ./components/ProductDetailsClient.tsx:12:3
+Parsing ecmascript source code failed
+  10 |   "use client"
+  11 |
+> 12 |   import { useState } from 'react'
+     |   ^^^^^^
+  13 |   import { useCart } from '../context/CartContext'
+  14 |   import { z } from 'zod'
+  15 |
+
+'import', and 'export' cannot be used outside of module code
+
+Import traces:
+  Client Component Browser:
+    ./components/ProductDetailsClient.tsx [Client Component Browser]
+    ./app/product/[id]/page.tsx [Client Component Browser]
+    ./app/product/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/ProductDetailsClient.tsx [Client Component SSR]
+    ./app/product/[id]/page.tsx [Client Component SSR]
+    ./app/product/[id]/page.tsx [Server Component]
+[00:11:06.770] Server  LOG      ✓ Compiled in 15ms
+[00:11:07.023] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:11:15.203] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:11:21.416] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:11:43.299] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:11:44.145] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:11:56.070] Server  LOG      ✓ Compiled in 12ms
+[00:12:12.129] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:13:25.718] Server  LOG      ✓ Compiled in 30ms
+[00:13:25.860] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:13:28.660] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:13:30.759] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:13:44.252] Browser ERROR   uncaughtError: ReferenceError: z is not defined
+[00:13:57.683] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:14:03.962] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:14:06.573] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:14:22.590] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:14:28.383] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
